@@ -1,5 +1,10 @@
-config.local.json
-__pycache__/
 build/
-dist/
-*.spec
+.gradle/
+.idea/
+run/
+*.iml
+__pycache__/
+app/config.local.json
+app/build/
+app/dist/
+app/*.spec

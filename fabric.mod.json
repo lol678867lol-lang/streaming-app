@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "streamstudio",
+  "version": "${version}",
+  "name": "Stream Studio",
+  "description": "Go live or record your screen straight from Minecraft (press K). Needs the Stream Studio app running on your PC.",
+  "authors": ["User"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["de.streamstudio.StreamStudio"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

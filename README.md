@@ -1,19 +1,20 @@
-# Stream Studio (App)
+# Stream Studio
 
-The streaming program for your PC. It records your screen and streams to Twitch
-or saves a video. You control it from Minecraft with the Stream Studio mod (key **K**).
+Go live on Twitch or record your screen from Minecraft Java 1.21.11 (Fabric). Press **K** in game.
 
-## Easiest: ready-made folder (nothing to install)
-1. Push this folder to a **private** GitHub repo.
-2. Under **Actions > Build EXE** download `StreamStudio-komplett` and unzip it.
-   It contains `StreamStudio.exe`, `ffmpeg.exe` and `config.json`.
-3. Put your Twitch stream key into `config.json`.
-4. Double-click `StreamStudio.exe` and keep the window open.
+Two parts in one repo:
+- **Mod** (Java files in the root): the remote control inside Minecraft.
+- **App** (`app/`): the streaming program on your PC (records the screen with FFmpeg).
 
-## Alternative: with Python
-Install Python 3 and FFmpeg (`winget install Gyan.FFmpeg`), then double-click `start.bat`.
+## Download after the build (GitHub > Actions)
+- **Build Mod** > artifact `streamstudio-jar`: put the `.jar` into your `mods` folder
+  (Fabric Loader 0.18+ and Fabric API for 1.21.11).
+- **Build App** > artifact `StreamStudio-App`: unzip, put your Twitch stream key into `config.json`,
+  start `StreamStudio.exe` and keep it open. FFmpeg is already included.
 
-## config.json
-- `audio_device`: list devices with `ffmpeg -list_devices true -f dshow -i dummy`
-- `encoder`: `libx264` or `h264_nvenc` (NVIDIA)
-- `resolution`, `fps`, `bitrate_kbps`, `record_folder`
+## Playing
+1. Start `StreamStudio.exe`.
+2. Start Minecraft with the mod and press **K**.
+3. **Go live** or **Record video**.
+
+Keep this repo **private** and never commit your real stream key.
