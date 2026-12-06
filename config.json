@@ -1,0 +1,11 @@
+{
+  "ffmpeg_path": "ffmpeg",
+  "twitch_stream_key": "DEIN_STREAM_KEY",
+  "rtmp_url": "rtmp://live.twitch.tv/app",
+  "resolution": "1920x1080",
+  "fps": 30,
+  "bitrate_kbps": 6000,
+  "encoder": "libx264",
+  "audio_device": "",
+  "record_folder": "~/Videos/StreamStudio"
+}
